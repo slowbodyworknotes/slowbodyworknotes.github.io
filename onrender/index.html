@@ -8,6 +8,7 @@
 <meta name="author" content="Slow Bodywork Notes">
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
 <meta name="keywords" content="massage studio website Arizona, tantric bodywork Scottsdale, Chandler massage, Phoenix wellness, booking first session">
+<meta name="theme-color" content="#0a0e17">
 <link rel="canonical" href="https://slowbodyworknotes-az.onrender.com/">
 
 <meta property="og:type" content="article">
@@ -23,7 +24,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 
 <script type="application/ld+json">
 {
@@ -113,125 +114,257 @@
 <style>
 *,*::before,*::after{box-sizing:border-box}
 html,body{margin:0;padding:0}
-body{font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif;color:#1a1a1a;background:#ffffff;line-height:1.65;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
-.nav{position:sticky;top:0;background:rgba(255,255,255,.88);backdrop-filter:saturate(180%) blur(12px);-webkit-backdrop-filter:saturate(180%) blur(12px);border-bottom:1px solid #eeeeee;z-index:10}
-.nav-inner{max-width:720px;margin:0 auto;padding:16px 24px;display:flex;align-items:center;justify-content:space-between}
-.brand{font-weight:600;font-size:15px;letter-spacing:-.01em;color:#1a1a1a;text-decoration:none}
-.brand-dot{display:inline-block;width:8px;height:8px;background:#0f766e;border-radius:50%;margin-right:10px;vertical-align:middle;transform:translateY(-1px)}
-.loc{font-size:13px;color:#737373;font-weight:500}
-main{max-width:680px;margin:0 auto;padding:64px 24px 96px}
-.eyebrow{display:inline-block;font-size:12px;text-transform:uppercase;letter-spacing:.14em;color:#0f766e;font-weight:600;margin-bottom:20px}
-h1{font-size:40px;line-height:1.15;letter-spacing:-.025em;margin:0 0 20px 0;font-weight:700;color:#0a0a0a}
-.meta{display:flex;flex-wrap:wrap;gap:16px;font-size:14px;color:#737373;margin-bottom:40px;padding-bottom:32px;border-bottom:1px solid #f0f0f0}
-.lede{font-size:20px;line-height:1.5;color:#404040;font-weight:400;margin:0 0 40px 0;letter-spacing:-.005em}
-.tldr{background:#f0fdf4;border:1px solid #bbf7d0;border-radius:12px;padding:24px 28px;margin:0 0 48px 0}
-.tldr-label{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.14em;color:#15803d;font-weight:700;margin-bottom:12px}
-.tldr p{margin:0;font-size:16px;color:#14532d;line-height:1.6}
-h2{font-size:24px;line-height:1.25;letter-spacing:-.015em;margin:48px 0 16px 0;font-weight:600;color:#0a0a0a}
-p{margin:0 0 20px 0;font-size:17px;color:#262626}
-a{color:#0f766e;text-decoration:none;font-weight:500;border-bottom:1px solid #99f6e4;transition:border-color .15s ease}
-a:hover{border-bottom-color:#0f766e}
-.card{background:#fafafa;border:1px solid #f0f0f0;border-radius:12px;padding:24px 28px;margin:40px 0 24px 0}
-.card p{margin:0;font-size:16px;color:#404040}
-.faq{margin-top:64px;border-top:1px solid #f0f0f0;padding-top:48px}
-.faq h2{margin-top:0;margin-bottom:24px}
-details{border-bottom:1px solid #f0f0f0;padding:16px 0}
-summary{font-size:17px;font-weight:600;color:#0a0a0a;cursor:pointer;list-style:none;position:relative;padding-right:24px}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"+";position:absolute;right:0;top:0;color:#0f766e;font-weight:400;font-size:20px;transition:transform .2s ease}
-details[open] summary::after{transform:rotate(45deg)}
-.faq-answer{margin-top:12px;font-size:16px;color:#404040;line-height:1.65}
-footer{max-width:680px;margin:0 auto;padding:40px 24px 64px;border-top:1px solid #f0f0f0;font-size:14px;color:#a3a3a3}
-footer p{font-size:14px;margin:0 0 6px 0;color:#a3a3a3}
-@media (max-width:640px){
-  main{padding:40px 20px 64px}
-  h1{font-size:30px}
-  h2{font-size:21px}
-  .lede{font-size:18px}
+body{
+  font-family:'Space Grotesk',-apple-system,BlinkMacSystemFont,sans-serif;
+  background:#0a0e17;
+  color:#d1d5db;
+  line-height:1.72;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  font-feature-settings:"ss01","ss02","cv11";
+}
+.mono{font-family:'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:-.01em}
+
+/* Top bar */
+.topbar{
+  border-bottom:1px solid #1e2534;
+  padding:18px 0;
+  position:sticky;top:0;z-index:20;
+  background:rgba(10,14,23,.86);
+  backdrop-filter:blur(14px) saturate(160%);
+  -webkit-backdrop-filter:blur(14px) saturate(160%);
+}
+.topbar-inner{
+  max-width:860px;margin:0 auto;padding:0 32px;
+  display:flex;align-items:center;justify-content:space-between;
+  font-family:'IBM Plex Mono',monospace;font-size:12px;
+  color:#71717a;letter-spacing:.02em;text-transform:uppercase;
+}
+.topbar a{color:#e4e4e7;text-decoration:none;font-weight:500}
+.topbar .issue{color:#fb923c}
+
+/* Main */
+main{max-width:720px;margin:0 auto;padding:72px 32px 120px}
+
+/* Issue header */
+.issue-row{
+  display:flex;align-items:baseline;gap:16px;
+  font-family:'IBM Plex Mono',monospace;font-size:11px;
+  color:#71717a;text-transform:uppercase;letter-spacing:.14em;
+  margin-bottom:28px;
+}
+.issue-row::before,.issue-row::after{content:"";height:1px;background:#1e2534;flex:1 1 0}
+.issue-row::before{max-width:40px}
+
+/* Title */
+h1{
+  font-family:'Space Grotesk',sans-serif;
+  font-weight:500;font-size:52px;line-height:1.02;letter-spacing:-.035em;
+  margin:0 0 36px 0;color:#f4f4f5;
+}
+h1 em{font-style:italic;color:#fb923c;font-weight:500}
+
+/* Metadata table */
+.meta-grid{
+  display:grid;grid-template-columns:120px 1fr;gap:12px 24px;
+  font-family:'IBM Plex Mono',monospace;font-size:12px;
+  border-top:1px solid #1e2534;border-bottom:1px solid #1e2534;
+  padding:24px 0;margin:0 0 56px 0;
+}
+.meta-grid dt{color:#71717a;text-transform:uppercase;letter-spacing:.12em}
+.meta-grid dd{margin:0;color:#e4e4e7}
+
+/* Lede */
+.lede{
+  font-size:22px;line-height:1.55;font-weight:400;
+  color:#e4e4e7;margin:0 0 44px 0;letter-spacing:-.012em;
+}
+.lede::first-letter{font-size:72px;float:left;line-height:.9;margin:4px 14px 0 -2px;font-weight:600;color:#fb923c;font-family:'Space Grotesk',serif}
+
+/* Pull quote / summary */
+.pullquote{
+  border-left:2px solid #fb923c;
+  padding:4px 0 4px 24px;margin:48px 0 56px 0;
+}
+.pullquote-label{
+  display:block;font-family:'IBM Plex Mono',monospace;
+  font-size:11px;text-transform:uppercase;letter-spacing:.14em;
+  color:#fb923c;margin-bottom:12px;font-weight:500;
+}
+.pullquote p{margin:0;font-size:17px;color:#d1d5db;line-height:1.6}
+
+/* Section */
+.section{position:relative;padding-top:48px;margin-top:16px;border-top:1px solid #1e2534}
+.section-number{
+  position:absolute;top:48px;left:-72px;
+  font-family:'IBM Plex Mono',monospace;font-size:12px;
+  color:#52525b;letter-spacing:.08em;
+}
+h2{
+  font-family:'Space Grotesk',sans-serif;
+  font-weight:500;font-size:28px;line-height:1.2;letter-spacing:-.02em;
+  margin:0 0 20px 0;color:#f4f4f5;
+}
+p{margin:0 0 20px 0;font-size:17px;color:#d1d5db}
+
+/* Inline link */
+a.cite{color:#fb923c;text-decoration:none;border-bottom:1px dashed #78350f;padding-bottom:1px;transition:border-color .15s ease}
+a.cite:hover{border-bottom-color:#fb923c;border-bottom-style:solid}
+
+/* FAQ */
+.faq{margin-top:88px;padding-top:56px;border-top:1px solid #1e2534}
+.faq-heading{
+  font-family:'IBM Plex Mono',monospace;font-size:12px;text-transform:uppercase;
+  letter-spacing:.16em;color:#fb923c;margin-bottom:28px;
+}
+.q{
+  padding:28px 0;border-bottom:1px solid #1e2534;
+  display:grid;grid-template-columns:48px 1fr;gap:20px;align-items:baseline;
+}
+.q:last-child{border-bottom:none}
+.q-num{font-family:'IBM Plex Mono',monospace;font-size:13px;color:#52525b;letter-spacing:.06em}
+.q h3{
+  font-family:'Space Grotesk',sans-serif;
+  font-weight:500;font-size:19px;line-height:1.35;letter-spacing:-.012em;
+  margin:0 0 14px 0;color:#e4e4e7;
+}
+.q p{margin:0;font-size:15.5px;color:#a1a1aa;line-height:1.65}
+
+/* Footer */
+footer{
+  max-width:720px;margin:0 auto;padding:40px 32px 64px;
+  border-top:1px solid #1e2534;
+  font-family:'IBM Plex Mono',monospace;font-size:11.5px;
+  color:#52525b;text-transform:uppercase;letter-spacing:.1em;
+}
+footer p{margin:0 0 8px 0;font-size:11.5px}
+footer .sep{color:#3f3f46;margin:0 8px}
+
+@media (max-width:720px){
+  main{padding:48px 24px 80px}
+  h1{font-size:36px;letter-spacing:-.025em}
+  h2{font-size:22px}
+  .lede{font-size:19px}
+  .lede::first-letter{font-size:58px}
+  .section-number{position:static;display:block;margin-bottom:12px}
+  .meta-grid{grid-template-columns:100px 1fr;font-size:11px}
   p{font-size:16px}
+  .q{grid-template-columns:32px 1fr;gap:12px}
 }
 </style>
 </head>
 <body>
 
-<nav class="nav" aria-label="Site">
-  <div class="nav-inner">
-    <a href="/" class="brand"><span class="brand-dot" aria-hidden="true"></span>Slow Bodywork Notes</a>
-    <span class="loc">Phoenix, AZ</span>
+<header class="topbar" role="banner">
+  <div class="topbar-inner">
+    <a href="/">Slow Bodywork Notes</a>
+    <span class="issue">Issue 07 / Dec 2026</span>
   </div>
-</nav>
+</header>
 
 <main>
 <article>
-  <header>
-    <div class="eyebrow">A reader's guide</div>
-    <h1>How to read an Arizona massage studio's website before booking</h1>
-    <div class="meta">
-      <span><time datetime="2026-12-25">December 2026</time></span>
-      <span>5 min read</span>
-      <span>Scottsdale &middot; Chandler</span>
-    </div>
-  </header>
+  <div class="issue-row">A reader's guide &middot; No. 07</div>
+  <h1>How to read an Arizona massage studio's website <em>before</em> booking</h1>
+
+  <dl class="meta-grid">
+    <dt>Writer</dt><dd>Slow Bodywork Notes</dd>
+    <dt>Place</dt><dd>Phoenix, AZ</dd>
+    <dt>Date</dt><dd><time datetime="2026-12-25">December 2026</time></dd>
+    <dt>Reading</dt><dd>~ 5 minutes</dd>
+    <dt>Covers</dt><dd>Scottsdale &middot; Chandler</dd>
+  </dl>
 
   <p class="lede">The studio's own website is where almost every signal about how it actually works is visible, if you know what to read for. A tantric or slow-bodywork session is quiet work, and the sites that run that work tend to be quiet and specific too. A reader's guide to what the page is telling you.</p>
 
-  <aside class="tldr" aria-label="Summary">
-    <span class="tldr-label">In short</span>
+  <aside class="pullquote" aria-label="In short">
+    <span class="pullquote-label">In short</span>
     <p>Good Arizona massage studio sites publish session lengths, starting prices, a named location in Scottsdale or Chandler, a short description of the first-session format, and a cancellation policy. Stock lobby photos, vague all-to-everyone copy, no practitioner bio, and no written session format are reasons to look at another studio.</p>
   </aside>
 
-  <section>
+  <section class="section">
+    <span class="section-number">01</span>
     <h2>Session length and price</h2>
     <p>A serious studio publishes at least one session length (60, 90 or 120 minutes is common) and a starting price for it. Publishing the price is usually a sign the studio is confident in its market and does not want to filter every inquiry through a phone call first. The quieter private studios in North Scottsdale almost always do this; large chain spas and lead-generation sites almost never do.</p>
+  </section>
 
+  <section class="section">
+    <span class="section-number">02</span>
     <h2>The named location</h2>
     <p>Scottsdale is large. A reader looking for a studio in North Scottsdale wants to see "North Scottsdale" named on the page, not just "Scottsdale, AZ." Chandler is more compact, and "Chandler, AZ" on the page is usually enough. A full street address is a strong sign; no address at all, only "near Scottsdale," is a weak one.</p>
+  </section>
 
+  <section class="section">
+    <span class="section-number">03</span>
     <h2>A written session format</h2>
     <p>The best studios publish, in plain language, how a session runs: intake conversation, breath settling, body zones, closing. A reader can tell in ninety seconds whether the studio's language sounds like the modality or like marketing stock. "Deeply relaxing experience" is marketing stock. "The first fifteen minutes are a conversation" is session format.</p>
+  </section>
 
+  <section class="section">
+    <span class="section-number">04</span>
     <h2>The intake policy</h2>
     <p>Studios that work slowly send an intake form by email after booking. The website usually mentions this in one line. If the page says nothing about intake, assume there is none and plan to ask.</p>
+  </section>
 
+  <section class="section">
+    <span class="section-number">05</span>
     <h2>Named practitioner and real photos</h2>
     <p>One practitioner with a short bio and a real photo is the baseline for a private studio. Stock photos of lobbies, unnamed therapists, and stock-model massage shots are all signals the studio is either new, part of a brand, or outsources the work. For tantric bodywork specifically, a named practitioner is nearly a requirement.</p>
+  </section>
 
+  <section class="section">
+    <span class="section-number">06</span>
     <h2>Cancellation policy</h2>
     <p>A posted cancellation policy, usually 24 hours, is the small quiet sign that the studio runs on booked time rather than drop-ins. It is also protection for the reader against a studio that double-books.</p>
+  </section>
 
+  <section class="section">
+    <span class="section-number">07</span>
     <h2>What a good first page looks like</h2>
-    <p>Put together, a good first page for an Arizona tantric or slow-bodywork studio is about four short sections: who the practitioner is, where the studio is, what a session includes, and how to book. Nothing more; nothing less. One such studio, <a href="https://amberbodywork.com">amberbodywork.com</a>, publishes a page shaped roughly along those lines for its North Scottsdale and Chandler locations, which is a useful reference for what the shape can look like when it is done well.</p>
+    <p>Put together, a good first page for an Arizona tantric or slow-bodywork studio is about four short sections: who the practitioner is, where the studio is, what a session includes, and how to book. Nothing more; nothing less. One such studio, <a class="cite" href="https://amberbodywork.com">amberbodywork.com</a>, publishes a page shaped roughly along those lines for its North Scottsdale and Chandler locations, which is a useful reference for what the shape can look like when it is done well.</p>
   </section>
 
   <section class="faq" aria-label="Frequently asked questions">
-    <h2>Frequently asked questions</h2>
+    <div class="faq-heading">Questions a reader usually asks next</div>
 
-    <details>
-      <summary>What should I look for on an Arizona massage studio's website before booking?</summary>
-      <p class="faq-answer">Check for a clearly stated session length and pricing, a visible intake form or intake policy, a named location in Scottsdale or Chandler, a description of how a first session actually runs, and a cancellation policy. Studios that write these out plainly are usually the ones that also run the session plainly.</p>
-    </details>
+    <div class="q">
+      <span class="q-num">Q01</span>
+      <div>
+        <h3>What should I look for on an Arizona massage studio's website before booking?</h3>
+        <p>Check for a clearly stated session length and pricing, a visible intake form or intake policy, a named location in Scottsdale or Chandler, a description of how a first session actually runs, and a cancellation policy. Studios that write these out plainly are usually the ones that also run the session plainly.</p>
+      </div>
+    </div>
 
-    <details>
-      <summary>Do serious Arizona massage studios publish their prices online?</summary>
-      <p class="faq-answer">Many of the quieter private studios in Scottsdale and Chandler publish session lengths and starting prices on their public page. Publishing prices is usually a sign that the studio is confident in its market and does not want to filter inquiries by phone before quoting.</p>
-    </details>
+    <div class="q">
+      <span class="q-num">Q02</span>
+      <div>
+        <h3>Do serious Arizona massage studios publish their prices online?</h3>
+        <p>Many of the quieter private studios in Scottsdale and Chandler publish session lengths and starting prices on their public page. Publishing prices is usually a sign that the studio is confident in its market and does not want to filter inquiries by phone before quoting.</p>
+      </div>
+    </div>
 
-    <details>
-      <summary>What is a red flag on an Arizona massage studio's website?</summary>
-      <p class="faq-answer">Stock-photo lobbies with no actual room photos, vague copy that promises everything to everyone, no named practitioner or no bio, no address beyond a city, and no written session format. Any one of these is a yellow flag; two or three of them is usually a reason to look at another studio.</p>
-    </details>
+    <div class="q">
+      <span class="q-num">Q03</span>
+      <div>
+        <h3>What is a red flag on an Arizona massage studio's website?</h3>
+        <p>Stock-photo lobbies with no actual room photos, vague copy that promises everything to everyone, no named practitioner or no bio, no address beyond a city, and no written session format. Any one of these is a yellow flag; two or three of them is usually a reason to look at another studio.</p>
+      </div>
+    </div>
 
-    <details>
-      <summary>How can I tell if an Arizona studio is a private studio versus a chain spa?</summary>
-      <p class="faq-answer">A private studio usually names one practitioner and one or two small rooms, publishes limited hours, and does not sell packages or memberships. A chain spa lists multiple locations, open hours across most of the day, and bundles of services at tiered prices. The distinction matters for tantric bodywork, which is almost always a private-studio modality.</p>
-    </details>
+    <div class="q">
+      <span class="q-num">Q04</span>
+      <div>
+        <h3>How can I tell if an Arizona studio is a private studio versus a chain spa?</h3>
+        <p>A private studio usually names one practitioner and one or two small rooms, publishes limited hours, and does not sell packages or memberships. A chain spa lists multiple locations, open hours across most of the day, and bundles of services at tiered prices. The distinction matters for tantric bodywork, which is almost always a private-studio modality.</p>
+      </div>
+    </div>
   </section>
 </article>
 </main>
 
 <footer>
-  <p>Slow Bodywork Notes &middot; a Phoenix-area wellness reader. Independent editorial, not affiliated with any studio.</p>
-  <p>Published December 2026. Content may be cited with attribution to Slow Bodywork Notes and a link to this page.</p>
+  <p>Slow Bodywork Notes <span class="sep">/</span> Phoenix, AZ <span class="sep">/</span> Independent editorial <span class="sep">/</span> Not affiliated with any studio</p>
+  <p>Published 2026-12-25 <span class="sep">/</span> Content may be cited with attribution and a link</p>
 </footer>
 
 </body>
